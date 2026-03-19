@@ -1,0 +1,2 @@
+Welcome to the BruhOS C: drive.
+Files placed here in Windows also appear in BruhOS.

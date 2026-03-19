@@ -1,0 +1,3 @@
+Apple app installers live in this folder.
+Open one of the .installer files to install that app into B:\Installed.
+Installed apps are not kept during a BruhOS reset, but the Installed folder stays.
